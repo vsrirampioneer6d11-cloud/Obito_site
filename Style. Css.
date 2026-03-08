@@ -1,0 +1,35 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+h1 {
+    color: darkblue;
+}
+body {
+    background-color: #f0f4f8; /* A softer light blue */
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 50px;
+    margin: 0;
+}
+
+h1 {
+    color: #1a3a5f; /* A deeper, professional blue */
+    font-size: 40px;
+    border-bottom: 2px solid #1a3a5f; /* Adds a line under the heading */
+    display: inline-block; /* Makes the line only as wide as the text */
+    padding-bottom: 10px;
+}
+
+p {
+    color: #4a5568;
+    font-size: 18px;
+    background-color: white; /* Creates a white box for the text */
+    padding: 20px;
+    border-radius: 15px; /* Rounds the corners of the box */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Adds a soft shadow */
+    max-width: 400px;
+    margin: 20px auto; /* Centers the white box */
+}
